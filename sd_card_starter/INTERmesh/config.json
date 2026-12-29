@@ -1,0 +1,11 @@
+{
+  "nodeName": "INTERmesh-User",
+  "wifiSsid": "",
+  "wifiPass": "",
+  "tcpHost": "rmap.world",
+  "tcpPort": 4242,
+  "localTcpServer": true,
+  "blePeerEnabled": false,
+  "audioMuted": false,
+  "brightness": 255
+}
